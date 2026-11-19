@@ -1,106 +1,21 @@
-# Hi, I'm Aseel Seef Azmy 👋
+# Hi, I'm Aseel 👋
 
-Senior Software Engineer and Team Lead with 5 years of experience building scalable distributed systems in FinTech and insurance. I'm currently expanding my expertise into **Artificial Intelligence, Machine Learning, and Data Science**, combining strong software engineering principles with modern AI technologies to build intelligent, data-driven solutions.
+Backend Software Engineer with ~5 years of experience building production services in **Java & Spring Boot** for the financial services industry.
 
-📍 Cambridge, UK
+### What I've done
+- Owned multiple backend services end-to-end — from design to client release and production support
+- Led a team of 10 backend engineers as Team Lead while staying hands-on (code & design reviews)
+- Built a shared framework for background task-runner services, so new services only implement their business logic
+- Redesigned a heavy service with metadata caching, cutting response time from ~20s to ~5s
+- Maintained CI/CD pipelines (build, tests, deploy) and handled client releases
 
----
+### What I'm building now
+- **[incident-rag](https://github.com/AseelSeef/incident-rag)** — RAG over public incident postmortems: embeddings, pgvector semantic search, cited answers from an LLM (Python)
+- **[mini-wsa](https://github.com/AseelSeef/mini-wsa)** — Security event analytics REST service: ingestion, attack classification, threat scoring (Java 21, Spring Boot, PostgreSQL)
 
-## 🚀 About Me
+### Tech
+**Backend:** Java, Spring Boot, REST, JPA/Hibernate, SQL Server, PostgreSQL  
+**Tools:** Docker, Git, Azure DevOps CI/CD  
+**AI/ML:** Python, RAG, LLMs, NLP, scikit-learn, XGBoost
 
-- 💻 5+ years of professional software engineering experience
-- 🤖 Currently specialising in AI, Machine Learning, and Data Science
-- 🧠 Passionate about Large Language Models (LLMs), NLP, Predictive Analytics, and Intelligent Systems
-- 🌱 Continuously learning and building real-world AI applications
-
----
-
-## 🛠️ Technical Skills
-
-### Programming Languages
-- Python
-- Java
-- SQL
-- C/C++
-- C#
-- JavaScript
-- Node.js
-- PHP
-
-### AI & Machine Learning
-- Scikit-learn
-- TensorFlow / Keras
-- XGBoost
-- BERTopic
-- Transformers
-- Ollama
-- Natural Language Processing (NLP)
-- Prompt Engineering
-
-### Data Science
-- Pandas
-- NumPy
-- Matplotlib
-- Seaborn
-- Feature Engineering
-- Model Evaluation
-
-### Backend & Software Engineering
-- Spring Boot
-- Jakarta EE
-- Hibernate (JPA)
-- REST APIs
-- Talend ETL
-- Docker
-- Azure DevOps
-- Git
-- SQL Server
-- MySQL
-- Linux
-
----
-
-# 📂 Featured Projects
-
-### 🧠 NLP Topic Modeling for Customer Reviews
-
-Developed an end-to-end NLP pipeline to analyse customer reviews using BERTopic, transformer-based emotion analysis, and Large Language Models (LLMs) to extract meaningful topics and generate actionable business insights.
-
-**Technologies:** Python, BERTopic, Transformers, Ollama, NLTK
-
----
-
-### 🎓 Student Dropout Prediction Using Machine Learning
-
-Built and compared XGBoost and Neural Network models to predict student dropout across multiple stages of the student lifecycle, demonstrating how predictive performance evolves as additional information becomes available.
-
-**Technologies:** Python, XGBoost, TensorFlow, Scikit-learn
-
----
-
-### 🚢 Ship Engine Anomaly Detection
-
-Developed an anomaly detection solution using deep learning techniques to identify abnormal behaviour in ship engine sensor data.
-
-**Technologies:** Python, TensorFlow, Autoencoders
-
----
-
-## 🌱 Currently Learning
-
-- Large Language Models (LLMs)
-- Retrieval-Augmented Generation (RAG)
-- AI Agents
-- MLOps
-- Production AI Systems
-
----
-
-## 📫 Connect with Me
-
-- 💼 LinkedIn: https://www.linkedin.com/in/aseel-seef-azmy/
-- 📧 Email: **seef87as@gmail.com**
-
----
-
-⭐ Thank you for visiting my GitHub! Feel free to explore my projects and connect with me.
+📍 Israel · [LinkedIn](https://linkedin.com/in/aseel-seef-azmy)
